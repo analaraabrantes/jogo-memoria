@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Memória Animal</title>
+
+<style>
+body{
+    margin:0;
+    font-family:Arial, sans-serif;
+    background:linear-gradient(135deg,#667eea,#764ba2);
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+.container{
+    background:white;
+    padding:40px;
+    border-radius:20px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.2);
+}
+
+button{
+    width:250px;
+    padding:15px;
+    margin:10px;
+    border:none;
+    border-radius:10px;
+    cursor:pointer;
+    font-size:18px;
+}
+
+.login{
+    background:#ff6b6b;
+    color:white;
+}
+
+.guest{
+    background:#4ecdc4;
+    color:white;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+    <h1>🐶 Memória Animal 🐱</h1>
+
+    <button class="login" onclick="window.location.href='https://us-east-1nu4vrvpju.auth.us-east-1.amazoncognito.com/login?client_id=5ejjhib8g8bat50ekh2at6d9an&response_type=token&scope=openid+email+profile&redirect_uri=http%3A%2F%2Flocalhost%3A5500%2Fjogo.html'">
+  Entrar com Cognito
+</button>
+    <button class="guest" onclick="entrarSemLogin()">
+        Jogar sem login
+    </button>
+</div>
+
+<script src="login.js?v=2"></script>
+
+</body>
+</html>

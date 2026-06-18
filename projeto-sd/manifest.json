@@ -1,0 +1,15 @@
+{
+  "name": "Memória Animal",
+  "short_name": "Memória",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#1d1038",
+  "theme_color": "#ff4f8b",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/616/616408.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

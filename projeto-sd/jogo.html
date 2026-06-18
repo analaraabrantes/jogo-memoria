@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Memória Animal</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="style.css">
+  <link rel="manifest" href="manifest.json">
+</head>
+<body class="game-page">
+
+  <aside class="sidebar">
+    <div class="logo">🐼</div>
+
+    <h1>MEMÓRIA</h1>
+    <h2>ANIMAL</h2>
+
+    <div class="user">
+      <div class="avatar">👩🏻</div>
+      <p>Olá,</p>
+      <strong>Ana Lara</strong>
+      <span id="status-login">ONLINE</span>
+    </div>
+
+    <button onclick="startGame()" class="side-btn pink">▶ Nova Partida</button>
+    <button onclick="loadRanking()" class="side-btn purple">🏆 Ranking</button>
+    <button onclick="voltarInicio()" class="side-btn dark">🏠 Início</button>
+    <button onclick="logout()" class="side-btn dark">↪ Sair</button>
+  </aside>
+
+  <main class="main">
+
+    <header class="topbar">
+      <h1>Jogo da Memória</h1>
+      <button onclick="logout()">Sair</button>
+    </header>
+
+    <section class="stats">
+      <div class="stat">
+        <span>⭐</span>
+        <div>
+          <p>Tentativas</p>
+          <strong id="attempts">0</strong>
+        </div>
+      </div>
+
+      <div class="stat">
+        <span>🕒</span>
+        <div>
+          <p>Tempo</p>
+          <strong id="time">00:00</strong>
+        </div>
+      </div>
+
+      <div class="stat">
+        <span>🎯</span>
+        <div>
+          <p>Pontuação</p>
+          <strong id="score">0</strong>
+        </div>
+      </div>
+
+      <div class="stat">
+        <span>❤️</span>
+        <div>
+          <p>Pares</p>
+          <strong id="pairs">0 / 8</strong>
+        </div>
+      </div>
+    </section>
+
+    <section class="game-area">
+      <div id="game-board" class="board"></div>
+    </section>
+
+    <section class="ranking-box">
+      <div class="ranking-title">
+        <h2>🏆 Ranking</h2>
+        <button onclick="loadRanking()">Atualizar</button>
+      </div>
+
+      <table>
+        <thead>
+          <tr>
+            <th>Posição</th>
+            <th>Jogador</th>
+            <th>Pontos</th>
+            <th>Tempo</th>
+          </tr>
+        </thead>
+
+        <tbody id="ranking">
+          <tr>
+            <td>🥇 1</td>
+            <td>Ana Lara</td>
+            <td>1200</td>
+            <td>00:45</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
